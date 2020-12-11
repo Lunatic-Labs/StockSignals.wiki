@@ -1,6 +1,6 @@
 # Welcome to the StockSignals wiki!
 
-Stock Signals provides automated stock signals along with other features for those who want to be informed about the stock marketing latest signals and updates dynamically. Stock Signals is a trading strength generator based on the technical analysis in the U.S stock market. Stock Signals give the user insights into the stock prices uptrends and downtrends in addition to the performance changes regularly.
+StockSignals provides automated stock signals along with other features for those who want to be informed about the stock marketing latest signals and updates dynamically. Stock Signals is a trading strength generator based on the technical analysis in the U.S stock market. Stock Signals give the user insights into the stock prices uptrends and downtrends in addition to the performance changes regularly.
 
 ## SS Features
 
